@@ -1,0 +1,122 @@
+export const graniteList = [
+  {
+    id: 1,
+    name: "Black Galaxy Granite",
+    type: "Granite",
+    color: "Black",
+    origin: "India (Andhra Pradesh)",
+    finish: "High Gloss Mirror Polished / Leathered / Lapatro",
+    thickness: "18mm, 20mm, 30mm",
+    usage: ["Kitchen Countertops", "High-End Flooring", "Accent Walls", "Staircases"],
+    description: "Deep, starry-night black granite accented by brilliant golden and copper specks. Sourced from the finest quarries, Black Galaxy offers a highly durable, scratch-resistant surface with an unparalleled luxurious depth.",
+    image: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80"
+  },
+  {
+    id: 2,
+    name: "Absolute Black Granite",
+    type: "Granite",
+    color: "Black",
+    origin: "India (Tamil Nadu)",
+    finish: "Super Polish / Honed / Matte / Flamed",
+    thickness: "16mm, 18mm, 20mm",
+    usage: ["Modern Kitchen Platforms", "Architectural Steps", "Bathroom Vanities", "Facade Cladding"],
+    description: "A solid, uniform pitch-black stone that radiates minimalist elegance. Absolute Black is highly sought after by architects for its sleek modern aesthetic, deep tone consistency, and dense crystalline structure.",
+    image: "https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?w=800&q=80"
+  },
+  {
+    id: 3,
+    name: "Alaska White Granite",
+    type: "Granite",
+    color: "White",
+    origin: "Brazil / India",
+    finish: "Mirror Polish / Brushed",
+    thickness: "18mm, 20mm",
+    usage: ["Premium Kitchen Islands", "Living Room Accents", "Bar Counters", "Bathroom Fireplaces"],
+    description: "An exquisite blend of frosty white and pale silver, interspersed with dramatic dark grey quartz and onyx veins. Alaska White brings a brilliant luminous quality and dynamic movement to any upscale interior design.",
+    image: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=800&q=80"
+  },
+  {
+    id: 4,
+    name: "Statuario Italian Marble",
+    type: "Marble",
+    color: "White",
+    origin: "Italy (Carrara Region)",
+    finish: "High-Gloss Italian Polish / Honed",
+    thickness: "18mm, 20mm",
+    usage: ["Grand Foyer Flooring", "Living Room Feature Walls", "Master Bathroom Cladding", "Sculptures"],
+    description: "The epitome of luxury. Statuario marble features a brilliant, milk-white background carved by bold, dramatic grey veins. Recognized worldwide as the choice of master sculptors and luxury designers.",
+    image: "https://images.unsplash.com/photo-1618220179428-22790b461013?w=800&q=80"
+  },
+  {
+    id: 5,
+    name: "Calacatta Gold Marble",
+    type: "Marble",
+    color: "Gold",
+    origin: "Italy (Apuan Alps)",
+    finish: "Bookmatched Polish / Honed",
+    thickness: "18mm, 20mm",
+    usage: ["Luxury Kitchen Backsplashes", "Statement Fireplace Surrounds", "Bespoke Dining Tables", "Villa Flooring"],
+    description: "A rare and prestigious natural stone featuring a crisp white background marked by gold, honey, and charcoal veins. When bookmatched, Calacatta Gold produces breathtaking, symmetrical natural art.",
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80"
+  },
+  {
+    id: 6,
+    name: "Steel Grey Granite",
+    type: "Granite",
+    color: "Grey",
+    origin: "India",
+    finish: "Lapatro / Flamed / Polished / Leathered",
+    thickness: "18mm, 20mm, 30mm",
+    usage: ["High-Traffic Commercial Flooring", "Outdoor Decks", "Parking Areas", "Heavy Duty Countertops"],
+    description: "A robust and highly functional dark grey stone with light silver flecks. Highly resistant to extreme weather conditions, making it the perfect selection for commercial projects and outdoor architectural application.",
+    image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800&q=80"
+  },
+  {
+    id: 7,
+    name: "Carrara White Marble",
+    type: "Marble",
+    color: "White",
+    origin: "Italy (Massa-Carrara)",
+    finish: "Polished / Honed / Satin",
+    thickness: "16mm, 18mm",
+    usage: ["Bathroom Vanities", "Staircases", "Window Sills", "Residential Flooring"],
+    description: "Classic, timeless, and sophisticated. Carrara White presents a soft, feather-like grey veining scattered across a clean, light stone background. It delivers an understated charm suitable for luxury residences.",
+    image: "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=800&q=80"
+  },
+  {
+    id: 8,
+    name: "Colonial Gold Granite",
+    type: "Granite",
+    color: "Gold",
+    origin: "India",
+    finish: "Mirror Polished / Honed",
+    thickness: "18mm, 20mm",
+    usage: ["Warm Kitchen Islands", "Corridor Flooring", "Wainscoting", "Reception Desks"],
+    description: "Featuring a warm creamy yellow background with golden hues and rich brown speckled patterns. Colonial Gold adds a welcoming warmth and an element of understated, timeless wealth.",
+    image: "https://images.unsplash.com/photo-1600585153490-76fb20a32601?w=800&q=80"
+  },
+  {
+    id: 9,
+    name: "Nero Marquina Marble",
+    type: "Marble",
+    color: "Black",
+    origin: "Spain / Italy",
+    finish: "Super Polish / Honed",
+    thickness: "18mm, 20mm",
+    usage: ["Bathroom Accent Walls", "Custom Table Tops", "Border Inlays", "Luxury Club Floors"],
+    description: "A dark black marble with striking white veins that burst across the slab like lightning. Nero Marquina creates an intense contrast that immediately demands attention and exudes designer prestige.",
+    image: "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?w=800&q=80"
+  },
+  {
+    id: 10,
+    name: "Botticino Classico Marble",
+    type: "Marble",
+    color: "Beige",
+    origin: "Italy (Brescia)",
+    finish: "Glossy Polish / Brushed",
+    thickness: "18mm, 20mm",
+    usage: ["Grand Hotel Lobbies", "Living Room Floors", "Balcony Railings", "Pillars"],
+    description: "A soft, premium beige marble with light brown veins and warm cream nuances. Its gentle coloring creates a calming, warm atmosphere of luxury, ideal for expansive commercial and villa projects.",
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80"
+  }
+];
